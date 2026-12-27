@@ -5,14 +5,12 @@
  */
 import type { ConfidenceLevel } from '../services/api/types';
 
-export function roundEnergy(_kcal: number): number {
-  // TODO: implement
-  throw new Error('not implemented');
+export function roundEnergy(kcal: number): number {
+  return Math.round(kcal / 10) * 10;
 }
 
-export function roundGrams(_g: number): number {
-  // TODO: implement
-  throw new Error('not implemented');
+export function roundGrams(g: number): number {
+  return Math.round(g);
 }
 
 export interface ConfidenceDisplay {
